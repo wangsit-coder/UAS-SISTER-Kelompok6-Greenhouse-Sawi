@@ -10,3 +10,7 @@
 8. Dashboard kontrol: .\.venv\Scripts\python tools\tombol.py lalu buka http://localhost:5000
 9. Grafik: analysis\e1.py (E1) dan analysis\e2_plot.py (E2), hasil di folder data
 10. Demo offline: tools\cmd.py offline=150
+
+8. Dashboard kontrol: .\.venv\Scripts\python tools\tombol.py lalu buka http://localhost:5000
+9. Grafik: analysis\e1.py (E1) dan analysis\e2_plot.py (E2), hasil di folder data
+10. Demo offline: tools\cmd.py offline=150
