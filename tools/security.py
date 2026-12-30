@@ -2,7 +2,7 @@ import json, time
 from common import client
 from config import BASE
 
-log = open("data/security_log.txt", "a", encoding="utf-8")
+log = open("data/security_log.txt", "a", encoding="utf-8", buffering=1)
 def note(*a):
     line = time.strftime("%F %T ") + " ".join(map(str, a))
     print(line)
