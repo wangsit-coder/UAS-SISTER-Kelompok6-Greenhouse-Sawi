@@ -1,0 +1,5 @@
+varian,switching_per_jam,std_galat
+tunggal,139.0,3.5438335244654273
+tunggal+filter,8.5,1.2045341823427995
+hysteresis,34.0,3.5438335244654273
+hysteresis+filter,3.5,1.2045341823427995
